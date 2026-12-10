@@ -1,4 +1,4 @@
-# Formatters
+# vimwok-formatters
 
 Format the current buffer with tools from its project or an attached language server.
 
@@ -6,7 +6,7 @@ Format the current buffer with tools from its project or an attached language se
 require("nvim_formatters").setup()
 ```
 
-Requires nvim-editor-core. Formatter executables are discovered locally. Use `:Format` or the `format(opts)` API. Formatter preference callbacks can be passed as `python` and `web`.
+Requires vimwok-editor-core. Formatter executables are discovered locally. Use `:Format` or the `format(opts)` API. Formatter preference callbacks can be passed as `python` and `web`.
 
 <!-- package-keys -->
 ## Developer profile shortcuts
